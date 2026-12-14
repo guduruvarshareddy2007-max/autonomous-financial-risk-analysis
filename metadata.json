@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous Financial Analysis & Risk Assessment",
+  "description": "Academic and internship system demonstrating ML, NLP, Time-Series forecasting, Keras Neural Networks, and quantitative financial risk modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
